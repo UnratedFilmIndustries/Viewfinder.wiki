@@ -4,6 +4,7 @@ Getting started
 ===============
 
 * [Installation](wiki/Installation)
+* [Commands](wiki/Commands)
 
 License
 =======
